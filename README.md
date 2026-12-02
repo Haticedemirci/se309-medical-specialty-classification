@@ -1,13 +1,13 @@
 # Medical Specialty Classification from Transcriptions (MTSamples)
 
-**Course:** SE309 ‚Äì Term Project  **Topic code:** SE309-14  **Working as:** Group (2 members)
+**Course:** SE309 – Term Project  **Topic code:** SE309-14  **Working as:** Group (2 members)
 
 ## Members
 
 | Name | Student no. | GitHub username |
 |---|---|---|
 | Hatice Demirci | 220201817 | [Haticedemirci](https://github.com/Haticedemirci) |
-| √ñmer Aldallƒ± | 220201912 | _TODO_ |
+| Ömer Aldallı | 220201912 | _TODO_ |
 
 ## What the project does
 
@@ -22,13 +22,13 @@ with measures suitable for imbalanced classes (macro-F1, per-class precision/rec
 
 - **Dataset:** Medical Transcriptions (MTSamples), Kaggle: <https://www.kaggle.com/datasets/tboyle10/medicaltranscriptions>
 - **Original source:** <https://www.mtsamples.com> (sample transcription reports)
-- **Licence / terms:** _TODO ‚Äì check and write the licence shown on the Kaggle page_
+- **Licence / terms:** _TODO – check and write the licence shown on the Kaggle page_
 - The data is publicly released sample text; it contains no identifiable patient data.
 
 ## How to run
 
-1. Open the notebooks in Google Colab: **File ‚Üí Open notebook ‚Üí GitHub**, then search for this repository.
-2. Run `notebooks/01_data_eda_preprocessing.ipynb` from top to bottom (**Runtime ‚Üí Run all**).
+1. Open the notebooks in Google Colab: **File → Open notebook → GitHub**, then search for this repository.
+2. Run `notebooks/01_data_eda_preprocessing.ipynb` from top to bottom (**Runtime → Run all**).
    It downloads the dataset automatically and saves the cleaned data.
 3. Run `notebooks/02_models_evaluation.ipynb` from top to bottom.
 
@@ -36,12 +36,12 @@ with measures suitable for imbalanced classes (macro-F1, per-class precision/rec
 
 ```
 se309-medical-specialty-classification/
-‚îú‚îÄ‚îÄ README.md
-‚îú‚îÄ‚îÄ notebooks/
-‚îÇ   ‚îú‚îÄ‚îÄ 01_data_eda_preprocessing.ipynb   # data, EDA, cleaning, class selection
-‚îÇ   ‚îî‚îÄ‚îÄ 02_models_evaluation.ipynb        # ZeroR, models, evaluation
-‚îî‚îÄ‚îÄ report/
-    ‚îî‚îÄ‚îÄ SE309-14_final_report.pdf         # final report (added at the end)
+├── README.md
+├── notebooks/
+│   ├── 01_data_eda_preprocessing.ipynb   # data, EDA, cleaning, class selection
+│   └── 02_models_evaluation.ipynb        # ZeroR, models, evaluation
+└── report/
+    └── SE309-14_final_report.pdf         # final report (added at the end)
 ```
 
 ## Who did what
@@ -49,14 +49,14 @@ se309-medical-specialty-classification/
 | Member | Contribution |
 |---|---|
 | Hatice Demirci | _TODO_ (e.g. data source, EDA, preprocessing, report: data and methods) |
-| √ñmer Aldallƒ± | _TODO_ (e.g. baseline and models, evaluation, report: results and limitations) |
+| Ömer Aldallı | _TODO_ (e.g. baseline and models, evaluation, report: results and limitations) |
 | Both | README, conclusion, presentation video |
 
 ## Presentation video
 
-_TODO ‚Äì add the link (make sure it is viewable by anyone with the link)._
+_TODO – add the link (make sure it is viewable by anyone with the link)._
 
 ## External code, libraries and AI tools
 
 - **Libraries:** pandas, numpy, scikit-learn, matplotlib, seaborn, kagglehub.
-- **AI tools:** _TODO ‚Äì e.g. "Claude was used to create the initial README and notebook skeletons and to explain GitHub usage."_
+- **AI tools:** _TODO – e.g. "Claude was used to create the initial README and notebook skeletons and to explain GitHub usage."_
