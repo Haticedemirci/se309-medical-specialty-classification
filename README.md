@@ -7,7 +7,7 @@
 | Name | Student no. | GitHub username |
 |---|---|---|
 | Hatice Demirci | 220201817 | [Haticedemirci](https://github.com/Haticedemirci) |
-| Ömer Aldallı | 220201912 | _TODO_ |
+| Ömer Aldallı | 220201912 | omoo34 |
 
 ## What the project does
 
