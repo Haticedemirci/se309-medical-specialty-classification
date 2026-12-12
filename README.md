@@ -1,62 +1,76 @@
 # Medical Specialty Classification from Transcriptions (MTSamples)
 
-**Course:** SE309 – Term Project  **Topic code:** SE309-14  **Working as:** Group (2 members)
+**Course:** SE309 AI and Data Science for Innovation in Health Science · Fall 2026–27
+**Topic code:** SE309-14   ·   **Working as:** Group (2 members)
+**Agreed extra feature(s):** – (not required for a group of 2)
 
 ## Members
 
 | Name | Student no. | GitHub username |
 |---|---|---|
-| Hatice Demirci | 220201817 | [Haticedemirci](https://github.com/Haticedemirci) |
-| Ömer Aldallı | 220201912 | omoo34 |
+| Hatice Demirci | 220201817 | [@Haticedemirci](https://github.com/Haticedemirci) |
+| Ömer Aldallı | 220201912 | [@omoo34](https://github.com/omoo34) |
 
 ## What the project does
 
-We predict the **medical specialty** (e.g. Cardiovascular / Pulmonary, Orthopedic, Neurology) of a
-medical transcription from its text. This is a multi-class text classification problem. We compare a
-ZeroR baseline with several classical machine-learning models using TF-IDF features and evaluate them
-with measures suitable for imbalanced classes (macro-F1, per-class precision/recall, confusion matrix).
+We predict the **medical specialty** of a clinical transcription (e.g. Cardiovascular / Pulmonary, Orthopedic, Neurology) from its text.
+The texts are cleaned and turned into bag-of-words / TF-IDF features, and two classifiers (Multinomial Naive Bayes and Logistic Regression) are compared with a ZeroR baseline using measures suitable for imbalanced classes (macro-F1, per-class precision and recall, confusion matrix).
+We also list the most informative words for each specialty.
+Such a model could help sort or index documents; it is a course project and **not** a diagnostic or clinical tool.
 
-> This is a course project. The model is **not** a diagnostic or clinical tool and must not be used as one.
+## How to install and run
 
-## Data source
+### Python / Colab
+1. Open `notebooks/project.ipynb` in Google Colab (**File → Open notebook → GitHub**, paste this repository's URL).
+2. **Runtime → Run all.** The notebook downloads the data itself from Kaggle (`kagglehub`); no other step is needed.
 
-- **Dataset:** Medical Transcriptions (MTSamples), Kaggle: <https://www.kaggle.com/datasets/tboyle10/medicaltranscriptions>
-- **Original source:** <https://www.mtsamples.com> (sample transcription reports)
-- **Licence / terms:** _TODO – check and write the licence shown on the Kaggle page_
-- The data is publicly released sample text; it contains no identifiable patient data.
+## Example output
 
-## How to run
+_TODO – add the main result table (cross-validation and test results) or a screenshot in `images/` at the end of the project._
 
-1. Open the notebooks in Google Colab: **File → Open notebook → GitHub**, then search for this repository.
-2. Run `notebooks/01_data_eda_preprocessing.ipynb` from top to bottom (**Runtime → Run all**).
-   It downloads the dataset automatically and saves the cleaned data.
-3. Run `notebooks/02_models_evaluation.ipynb` from top to bottom.
+## Data
+
+| Dataset | Source (link) | Size | Licence / terms of use |
+|---|---|---|---|
+| Medical Transcriptions (MTSamples) | [Kaggle – tboyle10/medicaltranscriptions](https://www.kaggle.com/datasets/tboyle10/medicaltranscriptions), originally [mtsamples.com](https://www.mtsamples.com) | _TODO_ rows × columns | _TODO – copy from the Kaggle page_ |
+
+> Only public or properly released data is used. No real patient records, and no identifiable health data uploaded to online tools.
+
+A short **data note** (who, why, when/where, label, missingness, impossible values, timing, consent) is in the report and in Section 2 of the notebook.
 
 ## Folder structure
 
 ```
-se309-medical-specialty-classification/
 ├── README.md
 ├── notebooks/
-│   ├── 01_data_eda_preprocessing.ipynb   # data, EDA, cleaning, class selection
-│   └── 02_models_evaluation.ipynb        # ZeroR, models, evaluation
-└── report/
-    └── SE309-14_final_report.pdf         # final report (added at the end)
+│   └── project.ipynb     # main notebook (course template, sections 1–11)
+├── images/               # result figures for this README
+└── reports/
+    └── final_report.pdf  # final report
 ```
+
+The data is not stored in the repository; the notebook downloads it.
 
 ## Who did what
 
-| Member | Contribution |
-|---|---|
-| Hatice Demirci | _TODO_ (e.g. data source, EDA, preprocessing, report: data and methods) |
-| Ömer Aldallı | _TODO_ (e.g. baseline and models, evaluation, report: results and limitations) |
-| Both | README, conclusion, presentation video |
+| Member | Main responsibilities | Main files / parts |
+|---|---|---|
+| @Haticedemirci | Problem, data and data note, exploration, cleaning and preparation; README | notebook §1–§5, README.md |
+| @omoo34 | ZeroR baseline, TF-IDF models, cross-validation, test evaluation, most informative words, limitations | notebook §6–§8 |
+| both | Contributions, references, report, video | notebook §9–§11, reports/ |
 
-## Presentation video
-
-_TODO – add the link (make sure it is viewable by anyone with the link)._
+Every member commits their own work from their own GitHub account.
 
 ## External code, libraries and AI tools
 
-- **Libraries:** pandas, numpy, scikit-learn, matplotlib, seaborn, kagglehub.
-- **AI tools:** _TODO – e.g. "Claude was used to create the initial README and notebook skeletons and to explain GitHub usage."_
+| What | Used for | Where |
+|---|---|---|
+| pandas, NumPy, Matplotlib | data handling and plots | notebook §3–§7 |
+| scikit-learn | TF-IDF, models, cross-validation, metrics | notebook §5–§7 |
+| kagglehub | downloading the dataset | notebook §3 |
+| Claude (AI assistant) | _TODO – describe exactly what it was used for_ | _TODO_ |
+
+## Reports and video
+
+- Final report: [`reports/final_report.pdf`](reports/final_report.pdf)
+- Presentation video: _TODO – link added at the final; every member appears_
